@@ -1,6 +1,6 @@
 # Filmes de Família
 
-[![Filmes de Família: conte a história de quem cuidou de você](guia/assets/banner.jpg)](https://inematds.github.io/filmes-de-familia/guia/)
+[![Filmes de Família: conte a história de quem cuidou de você](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filmes-de-familia/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ e de um gerador de vídeo.
 
 ## 📖 Guia de uso
 
-Guia completo, com os três filmes inteiros, imagens de cada etapa e a comparação dos geradores: **https://inematds.github.io/filmes-de-familia/guia/**
+Guia completo, com os três filmes inteiros, imagens de cada etapa e a comparação dos geradores: **https://linnoff88-dev.github.io/arckhe-filmes-de-familia/guia/**
 
 - Construir do zero, da pasta vazia ao filme: [PLAYBOOK.md](PLAYBOOK.md)
 - As cenas dos nossos filmes: [roteiro/](roteiro/) (conta o final dos três)
@@ -27,7 +27,7 @@ do lado. Ou, no [aplicativo do Claude](https://code.claude.com/docs/en/desktop-q
 pasta. Preencha as três linhas e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/filmes-de-familia: o README, o PLAYBOOK e a pasta roteiro. Explique em linguagem simples o que o kit faz, o que eu preciso ter e quanto custa. Não instale, não crie conta e não gaste nada antes do meu sim.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-filmes-de-familia: o README, o PLAYBOOK e a pasta roteiro. Explique em linguagem simples o que o kit faz, o que eu preciso ter e quanto custa. Não instale, não crie conta e não gaste nada antes do meu sim.
 
 Quem cuidou de mim: (escreva aqui)
 Um gesto que essa pessoa sempre fazia: (escreva aqui)
@@ -103,7 +103,7 @@ A montagem não usa placa de vídeo.
 ### Baixar e preparar
 
 ```bash
-git clone https://github.com/inematds/filmes-de-familia
+git clone https://github.com/linnoff88-dev/arckhe-filmes-de-familia
 cd filmes-de-familia
 python3 -m venv .venv && . .venv/bin/activate
 pip install opencv-python-headless numpy pillow
@@ -193,12 +193,12 @@ O kit conhece três filmes: `fio`, `colo` e `ligo`. O caminho mais curto é rees
 2. Apague as listas antigas dele (`roteiro/listas/colo-*`) e rode `python3 roteiro/gera.py`.
 3. Reescreva `roteiro/corte-colo.json` com as suas cenas e a sua música.
 4. Troque o cartão final em `kit/telas.py`: frase, título e crédito da música, no item `UC` de `CARTAO`, e a assinatura
-   `um filme do inema.club`.
+   `um filme do arckhe`.
 5. Comece com `output/` vazia. O kit pula o que já existe, e um desenho antigo entraria no seu filme.
 
 ## Licença e créditos
 
-- **Código:** MIT. **Filmes e imagens:** INEMA.CLUB. Veja [LICENSE](LICENSE).
+- **Código:** MIT. **Filmes e imagens:** ARCKHÉ AI. Veja [LICENSE](LICENSE).
 - **Fonte Sora:** SIL Open Font License.
 - **Músicas**, com crédito obrigatório em quem usar:
   - 'Within Our Nature' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au

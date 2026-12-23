@@ -1,6 +1,6 @@
 # Filmes de Família
 
-[![Filmes de Família: Tell the story of someone who took care of you](guia/assets/banner-en.jpg)](https://inematds.github.io/filmes-de-familia/guia/en/)
+[![Filmes de Família: Tell the story of someone who took care of you](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filmes-de-familia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@
 
 ## 📖 User guide
 
-The full guide includes all three films, images from each step, and a comparison of the generators: **https://inematds.github.io/filmes-de-familia/guia/en/**
+The full guide includes all three films, images from each step, and a comparison of the generators: **https://linnoff88-dev.github.io/arckhe-filmes-de-familia/guia/en/**
 
 - Build from scratch, from an empty folder to a finished film: [PLAYBOOK.md](PLAYBOOK.en.md)
 - Scenes from our films: [roteiro/](roteiro/) (spoils all three endings)
@@ -23,7 +23,7 @@ Or, in the [Claude app](https://code.claude.com/docs/en/desktop-quickstart), ope
 Fill in the three lines and paste this:
 
 ```text
-Read the repository at https://github.com/inematds/filmes-de-familia. Read the README, the PLAYBOOK, and the roteiro folder. Explain in plain language what the kit does, what I need, and how much it costs. Ask for my approval before installing anything, creating an account, or spending money.
+Read the repository at https://github.com/linnoff88-dev/arckhe-filmes-de-familia. Read the README, the PLAYBOOK, and the roteiro folder. Explain in plain language what the kit does, what I need, and how much it costs. Ask for my approval before installing anything, creating an account, or spending money.
 
 Who took care of me: (write here)
 One thing they always did: (write here)
@@ -99,7 +99,7 @@ You don’t need a graphics card to assemble the film.
 ### Download and set up
 
 ```bash
-git clone https://github.com/inematds/filmes-de-familia
+git clone https://github.com/linnoff88-dev/arckhe-filmes-de-familia
 cd filmes-de-familia
 python3 -m venv .venv && . .venv/bin/activate
 pip install opencv-python-headless numpy pillow
@@ -189,12 +189,12 @@ The kit comes with three films: `fio`, `colo`, and `ligo`. The quickest way to u
 2. Delete its old lists (`roteiro/listas/colo-*`) and run `python3 roteiro/gera.py`.
 3. Rewrite `roteiro/corte-colo.json` with your own scenes and music.
 4. Update the end card in `kit/telas.py`. Change the line of text, title, and music credit in the `UC` entry in `CARTAO`, and update the sign-off
-   `um filme do inema.club` (a film by inema.club).
+   `um filme do arckhe` (a film by arckhe).
 5. Start with an empty `output/` folder. The kit skips files that already exist, so an old illustration could end up in your film.
 
 ## License and credits
 
-- **Code:** MIT. **Films and images:** INEMA.CLUB. See [LICENSE](LICENSE).
+- **Code:** MIT. **Films and images:** ARCKHÉ AI. See [LICENSE](LICENSE).
 - **Sora font:** SIL Open Font License.
 - **Music** (credit required if you use these tracks):
   - 'Within Our Nature' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au

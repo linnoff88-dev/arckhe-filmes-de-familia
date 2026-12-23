@@ -1,6 +1,6 @@
 # Filmes de Família
 
-[![Filmes de Família: cuenta la historia de quien te cuidó](guia/assets/banner-es.jpg)](https://inematds.github.io/filmes-de-familia/guia/es/)
+[![Filmes de Família: cuenta la historia de quien te cuidó](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filmes-de-familia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Necesitas una suscripción a Codex y un generador de video.
 
 ## 📖 Guía de uso
 
-Guía completa con las tres películas, imágenes de cada etapa y una comparación de los generadores: **https://inematds.github.io/filmes-de-familia/guia/es/**
+Guía completa con las tres películas, imágenes de cada etapa y una comparación de los generadores: **https://linnoff88-dev.github.io/arckhe-filmes-de-familia/guia/es/**
 
 - Crea tu película desde cero, empezando con una carpeta vacía: [PLAYBOOK.md](PLAYBOOK.es.md)
 - Las escenas de nuestras películas: [roteiro/](roteiro/) (revela el final de las tres)
@@ -25,7 +25,7 @@ Guía completa con las tres películas, imágenes de cada etapa y una comparaci�
 En la [aplicación de ChatGPT](https://developers.openai.com/codex/app) (página en inglés) para computadora, abre una carpeta vacía y elige **Codex** en la barra lateral. Si usas la [aplicación de Claude](https://code.claude.com/docs/en/desktop-quickstart) (página en inglés), abre la pestaña **Code** y elige la carpeta. Completa las tres líneas y pega este texto:
 
 ```text
-Lee el repositorio https://github.com/inematds/filmes-de-familia: el README, el PLAYBOOK y la carpeta roteiro. Explícame en palabras simples qué hace el kit, qué necesito y cuánto cuesta. No instales nada, no crees ninguna cuenta y no gastes nada hasta que te dé permiso.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-filmes-de-familia: el README, el PLAYBOOK y la carpeta roteiro. Explícame en palabras simples qué hace el kit, qué necesito y cuánto cuesta. No instales nada, no crees ninguna cuenta y no gastes nada hasta que te dé permiso.
 
 Quién me cuidó: (escribe aquí)
 Un gesto que esa persona hacía siempre: (escribe aquí)
@@ -101,7 +101,7 @@ El montaje no requiere una tarjeta gráfica.
 ### Descargar y preparar
 
 ```bash
-git clone https://github.com/inematds/filmes-de-familia
+git clone https://github.com/linnoff88-dev/arckhe-filmes-de-familia
 cd filmes-de-familia
 python3 -m venv .venv && . .venv/bin/activate
 pip install opencv-python-headless numpy pillow
@@ -191,12 +191,12 @@ El kit incluye tres películas: `fio`, `colo` y `ligo`. Lo más rápido es reesc
 2. Borra las listas anteriores de `colo` (`roteiro/listas/colo-*`) y ejecuta `python3 roteiro/gera.py`.
 3. Reescribe `roteiro/corte-colo.json` con tus escenas y tu música.
 4. Cambia la tarjeta final en `kit/telas.py`. Edita la frase, el título y el crédito de la música en el elemento `UC` de `CARTAO`. Cambia también la firma
-   `um filme do inema.club` (una película de inema.club).
+   `um filme do arckhe` (una película de arckhe).
 5. Empieza con la carpeta `output/` vacía. El kit se salta los archivos que ya existen, así que una ilustración antigua podría aparecer en tu película.
 
 ## Licencia y créditos
 
-- **Código:** MIT. **Películas e imágenes:** INEMA.CLUB. Consulta [LICENSE](LICENSE).
+- **Código:** MIT. **Películas e imágenes:** ARCKHÉ AI. Consulta [LICENSE](LICENSE).
 - **Fuente Sora:** SIL Open Font License.
 - **Música** (si la usas, debes dar crédito):
   - 'Within Our Nature' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au

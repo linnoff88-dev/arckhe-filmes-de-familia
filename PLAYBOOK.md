@@ -1,6 +1,6 @@
 # PLAYBOOK: da pasta vazia ao filme da sua família
 
-**O que é:** o passo a passo para fazer um curta de animação com a sua história. **Para quem:** quem vai usar o Claude Code ou o Codex e topa colar comandos. Se quiser só entender, veja o [guia](https://inematds.github.io/filmes-de-familia/guia/).
+**O que é:** o passo a passo para fazer um curta de animação com a sua história. **Para quem:** quem vai usar o Claude Code ou o Codex e topa colar comandos. Se quiser só entender, veja o [guia](https://linnoff88-dev.github.io/arckhe-filmes-de-familia/guia/).
 
 ## 1. O que você vai construir
 
@@ -59,7 +59,7 @@ filmes-de-familia/
 ### Passo 1. Baixar o kit e preparar o Python (⚙️) ✅
 
 ```bash
-git clone https://github.com/inematds/filmes-de-familia
+git clone https://github.com/linnoff88-dev/arckhe-filmes-de-familia
 cd filmes-de-familia
 python3 -m venv .venv && . .venv/bin/activate
 pip install opencv-python-headless numpy pillow
@@ -132,7 +132,7 @@ FRASES = [("C01", .7, "Todo dia ela me esperava no portão."), ("C03", .7, "Aind
 
 ### Passo 4. Trocar o cartão final e gerar as listas (⚙️) ✅
 
-O cartão do fim é o item `UC` de `CARTAO`, em `kit/telas.py`. Troque a frase, o título, a cor e o crédito da música. Troque também a assinatura `um filme do inema.club`, no mesmo arquivo. **Sem isso, o seu filme termina com a frase e a assinatura do nosso.** Depois:
+O cartão do fim é o item `UC` de `CARTAO`, em `kit/telas.py`. Troque a frase, o título, a cor e o crédito da música. Troque também a assinatura `um filme do arckhe`, no mesmo arquivo. **Sem isso, o seu filme termina com a frase e a assinatura do nosso.** Depois:
 
 ```bash
 rm -f roteiro/listas/colo-*.json      # sem isto, sobram listas do filme antigo

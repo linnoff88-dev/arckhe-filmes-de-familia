@@ -59,7 +59,7 @@ def tela(nome, t, d, n=0, **k):
     for i, s in enumerate(c["linhas"]): img = poe(img, s, c["tam"], ys[i], BRANCO, rampa(t, .6 + i * .9, 1.3 + i * .9), 700, 0)
     img = poe(img, c["titulo"], 66, 780, BRANCO, rampa(t, 1.8, 2.4), 600, 0)
     img = poe(img, f"Música: {c['musica']}" if c["musica"] else "", c.get("cred", 40), 1000, CINZA, rampa(t, 2.2, 2.8), 500, 0)
-    return np.clip(poe(img, "um filme do inema.club", c.get("sub", 52), 862, CINZA, rampa(t, 2.2, 2.8), 400, 0) * (1 - rampa(t, d - .8, d)), 0, 1)
+    return np.clip(poe(img, "um filme do arckhe", c.get("sub", 52), 862, CINZA, rampa(t, 2.2, 2.8), 400, 0) * (1 - rampa(t, d - .8, d)), 0, 1)
 
 
 if __name__ == "__main__":
